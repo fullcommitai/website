@@ -14,8 +14,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Full Commit App",
-  description: "Built with Full Commit starter",
+  title: "Full Commit AI — From Idea to Impact",
+  description:
+    "AI-powered product development for first-time founders. We help entrepreneurs take ideas and turn them into real-world products.",
 };
 
 export default function RootLayout({
@@ -28,7 +29,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-screen">
         {children}
         <Toaster />
       </body>
